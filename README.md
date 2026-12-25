@@ -1,12 +1,12 @@
 # Edgar Tello Portfolio — Desarrollador Full Stack & Estudiante de Ingeniería Informática
 
-Portfolio moderno y profesional personalizado con la información real de **Edgar Mauricio Tello Meléndez**, incluyendo sus proyectos académicos, experiencia profesional en IA, certificaciones, habilidades técnicas y CV descargable.
+Portfolio moderno y profesional personalizado con la información de **Edgar Mauricio Tello Meléndez**, incluyendo sus proyectos académicos, experiencia profesional en IA, certificaciones, habilidades técnicas y CV descargable.
 
 ## Estructura
 
 ```
 portfolio-clasico/
-├── index.html                  # HTML personalizado con datos reales, SEO, Open Graph y JSON-LD
+├── index.html                  # HTML personalizado con SEO, Open Graph y JSON-LD
 ├── css/
 │   └── style.css               # Diseño moderno + variables para tema claro/oscuro
 ├── js/
@@ -59,7 +59,7 @@ portfolio-clasico/
 - **Toggle tema claro/oscuro:** Con memoria en `localStorage`.
 - **Multiidioma ES/EN:** Todo el portfolio se traduce, incluyendo ambas terminales y el código del artwork "curiosidad + práctica" / "curiosity + practice".
 - **CV descargable:** PDF en `assets/cv/CV_ETM_v2-2026-ES.pdf`, accesible desde el botón "Descargar CV" en la navbar y en la sección Sobre mí.
-- **SEO optimizado:** Metaetiquetas, Open Graph, Twitter Cards, canonical, JSON-LD (Schema.org Person con datos reales).
+- **SEO optimizado:** Metaetiquetas, Open Graph, Twitter Cards, canonical, JSON-LD (Schema.org Person con datos personales).
 - **Responsive:** Menú móvil, grids adaptativos, terminal usable en móvil.
 
 ## Cómo usar el frontend

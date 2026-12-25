@@ -75,11 +75,11 @@ ${message}
 
 // Endpoint de salud
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', service: 'devretro-contact-api' });
+  res.json({ status: 'ok', service: 'edgar-tello-contact-api' });
 });
 
 app.listen(PORT, () => {
-  console.log(`[DevRetro Backend] Escuchando en http://localhost:${PORT}`);
+  console.log(`[EdgarTello Backend] Escuchando en http://localhost:${PORT}`);
 });
 
 module.exports = app;

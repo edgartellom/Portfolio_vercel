@@ -1,7 +1,7 @@
 {
-  "name": "devretro-contact-backend",
+  "name": "edgar-tello-contact-backend",
   "version": "1.0.0",
-  "description": "Backend para el formulario de contacto del portfolio DevRetro",
+  "description": "Backend para el formulario de contacto del portfolio de Edgar Tello",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
