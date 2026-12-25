@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#0f172a">
+
+    <title id="page-title">Edgar Mauricio Tello | Desarrollador Full Stack & Estudiante de Ingeniería Informática</title>
+    <meta name="description" content="Desarrollador Full Stack y estudiante de Ingeniería Informática y DAM. Especializado en aplicaciones web, IA y entrenamiento de modelos. Conoce mis proyectos, experiencia y contáctame.">
+    <meta name="keywords" content="Edgar Tello, desarrollador full stack, ingeniería informática, DAM, Java, Python, JavaScript, React, Node.js, IA, proyectos académicos, portfolio">
+    <meta name="author" content="Edgar Mauricio Tello Meléndez">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://edgartellom.github.io/portfolio/">
+    <meta property="og:title" content="Edgar Mauricio Tello | Desarrollador Full Stack & Estudiante de Ingeniería Informática">
+    <meta property="og:description" content="Desarrollador Full Stack y estudiante de Ingeniería Informática y DAM. Especializado en aplicaciones web, IA y entrenamiento de modelos.">
+    <meta property="og:image" content="https://edgartellom.github.io/portfolio/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Edgar Tello Portfolio">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://edgartellom.github.io/portfolio/">
+    <meta name="twitter:title" content="Edgar Mauricio Tello | Desarrollador Full Stack & Estudiante de Ingeniería Informática">
+    <meta name="twitter:description" content="Desarrollador Full Stack y estudiante de Ingeniería Informática y DAM. Especializado en aplicaciones web, IA y entrenamiento de modelos.">
+    <meta name="twitter:image" content="https://edgartellom.github.io/portfolio/assets/og-image.jpg">
+
+    <link rel="canonical" href="https://edgartellom.github.io/portfolio/">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%3C%3E%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%3C%3E%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVEGACIÓN MODERNA ===================== -->
+    <nav class="nav-container" id="navbar">
+        <div class="nav-content">
+            <a href="#" class="nav-logo" aria-label="Ir al inicio">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span class="logo-text" data-i18n="nav.logo">Edgar<span class="logo-accent">Tello</span></span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active" data-i18n="nav.inicio">Inicio</a>
+                <a href="#about" class="nav-link" data-i18n="nav.sobre">Sobre mí</a>
+                <a href="#skills" class="nav-link" data-i18n="nav.habilidades">Habilidades</a>
+                <a href="#projects" class="nav-link" data-i18n="nav.proyectos">Proyectos</a>
+                <a href="#experience" class="nav-link" data-i18n="nav.experiencia">Experiencia</a>
+                <a href="#certifications" class="nav-link" data-i18n="nav.certificaciones">Certificaciones</a>
+                <a href="#terminal" class="nav-link" data-i18n="nav.terminal">Terminal</a>
+                <a href="#contact" class="nav-link" data-i18n="nav.contacto">Contacto</a>
+            </div>
+
+            <a href="assets/cv/CV_ETM_v2-2026-ES.pdf" class="nav-btn" download data-i18n="nav.descargarCV">Descargar CV</a>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" class="nav-icon-btn" aria-label="Cambiar tema" title="Tema claro/oscuro">
+                    <span class="icon theme-icon">🌙</span>
+                </button>
+                <button id="lang-toggle" class="nav-icon-btn" aria-label="Cambiar idioma" title="Español/Inglés">
+                    <span class="icon lang-icon">🇪🇸</span>
+                </button>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION (EFECTO WOW MODERNO) ===================== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid-glow"></div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-kicker">
+                    <span class="badge" data-i18n="hero.kicker1">Desarrollador Full Stack</span>
+                    <span class="divider">•</span>
+                    <span class="badge" data-i18n="hero.kicker2">Estudiante de Ingeniería Informática</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="hero-fixed" data-i18n="hero.fixed">Estudiante de </span> <br>
+                    <span id="typewriter" class="highlight"></span>
+                </h1>
+
+                <p class="hero-subtitle" data-i18n="hero.subtitle">
+                    Desarrollador Full Stack con experiencia en entrenamiento y evaluación de modelos de Inteligencia Artificial. Especializado en aplicaciones web eficientes, frontend y backend.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary" data-i18n="projects.ver">Ver mis proyectos</a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="contact.btn">Contáctame</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" data-i18n="hero.stat1">3+</span>
+                        <span class="stat-label" data-i18n="hero.stat1label">Años de formación</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-i18n="hero.stat2">Full Stack</span>
+                        <span class="stat-label" data-i18n="hero.stat2label">Desarrollador</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-i18n="hero.stat3">IA + Web</span>
+                        <span class="stat-label" data-i18n="hero.stat3label">Especialización</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="terminal-preview">
+                    <div class="terminal-window-preview">
+                        <div class="terminal-header-preview">
+                            <div class="terminal-dots-preview">
+                                <div class="dot-preview red"></div>
+                                <div class="dot-preview yellow"></div>
+                                <div class="dot-preview green"></div>
+                            </div>
+                            <div class="terminal-title-preview">zsh — edgar@portfolio:~$</div>
+                        </div>
+                        <div class="terminal-body-preview">
+                            <div class="line-preview"><span class="prompt-preview">$</span> <span class="text-preview" data-i18n="termPrev.whoami">whoami</span></div>
+                            <div class="line-preview"><span class="output-preview" data-i18n="termPrev.name">Edgar Mauricio Tello</span></div>
+                            <div class="line-preview"><span class="prompt-preview">$</span> <span class="text-preview" data-i18n="termPrev.cat">cat portfolio.md</span></div>
+                            <div class="line-preview typing-preview"><span class="output-preview" data-i18n="termPrev.passion">Desarrollador Full Stack apasionado por la IA y el código...</span><span class="blink-preview">█</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-arrow">
+                <span></span><span></span><span></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== SOBRE MÍ ===================== -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="about.title">Sobre mí</h2>
+                <p class="section-subtitle" data-i18n="about.subtitle">Mi camino en la informática</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-intro" data-i18n="about.intro">
+                        Hola, soy <strong class="name-highlight">Edgar Mauricio Tello Meléndez</strong>. Desarrollador Full Stack y estudiante de <strong>Ingeniería Informática</strong> en la Universidad de Buenos Aires y del <strong>Ciclo Formativo de DAM</strong> online en DigitechFP.
+                    </p>
+                    <p data-i18n="about.p1">
+                        Me especializo en el desarrollo de aplicaciones web, creando soluciones eficientes tanto en frontend como backend. Tengo experiencia en entrenamiento y evaluación de modelos de Inteligencia Artificial, trabajando en la detección de errores y elaboración de respuestas ideales para problemas de programación.
+                    </p>
+                    <p data-i18n="about.p2">
+                        Me motiva aprender nuevas tecnologías y aplicarlas en proyectos con impacto real. Soy apasionado por la programación clásica y el código limpio, y busco crecer profesionalmente en entornos de desarrollo web e inteligencia artificial.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">🎓</div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-i18n="about.stat1">2</div>
+                                <div class="stat-label" data-i18n="about.stat1label">Formaciones activas</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">💼</div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-i18n="about.stat2">1</div>
+                                <div class="stat-label" data-i18n="about.stat2label">Experiencia profesional</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📚</div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-i18n="about.stat3">100%</div>
+                                <div class="stat-label" data-i18n="about.stat3label">Comprometido con el código</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-contact">
+                        <a href="assets/cv/CV_ETM_v2-2026-ES.pdf" class="btn btn-outline" download data-i18n="about.downloadCV">Descargar mi CV</a>
+                        <a href="mailto:edmateme@gmail.com" class="btn btn-secondary" data-i18n="about.contact">Escríbeme por email</a>
+                    </div>
+                </div>
+
+                <div class="about-visual">
+                    <div class="artwork-modern">
+                        <div class="glow-sphere glow-blue"></div>
+                        <div class="glow-sphere glow-pink"></div>
+                        <div class="code-snippet">
+                            <div class="code-line"><span class="keyword">function</span> <span class="function">learn</span>() {</div>
+                            <div class="code-line indent"><span class="keyword">return</span> <span class="string" data-i18n="about.code">"curiosidad + práctica"</span>;</div>
+                            <div class="code-line">}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== HABILIDADES ===================== -->
+    <section id="skills" class="section skills-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="skills.title">Habilidades técnicas</h2>
+                <p class="section-subtitle" data-i18n="skills.subtitle">Tecnologías que domino y uso día a día</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">🖥️</span>
+                        <span class="skill-name" data-i18n="skills.cat1">Backend y Sistemas</span>
+                    </div>
+                    <ul class="skill-list">
+                        <li><span>Java</span><span class="level">90%</span></li>
+                        <li><span>JavaFX</span><span class="level">85%</span></li>
+                        <li><span>Python</span><span class="level">85%</span></li>
+                        <li><span>Node.js</span><span class="level">80%</span></li>
+                        <li><span>Express</span><span class="level">80%</span></li>
+                        <li><span>Golang</span><span class="level">60%</span></li>
+                        <li><span>C++</span><span class="level">60%</span></li>
+                        <li><span>Ruby / Smalltalk</span><span class="level">50%</span></li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">🌐</span>
+                        <span class="skill-name" data-i18n="skills.cat2">Frontend y Web</span>
+                    </div>
+                    <ul class="skill-list">
+                        <li><span>JavaScript (ES6+)</span><span class="level">85%</span></li>
+                        <li><span>React</span><span class="level">85%</span></li>
+                        <li><span>HTML5 / CSS3</span><span class="level">90%</span></li>
+                        <li><span>Redux / Zustand / Context</span><span class="level">75%</span></li>
+                        <li><span>Flask / Django</span><span class="level">70%</span></li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">🛠️</span>
+                        <span class="skill-name" data-i18n="skills.cat3">Bases de datos, DevOps y Herramientas</span>
+                    </div>
+                    <ul class="skill-list">
+                        <li><span>MySQL / MariaDB / PostgreSQL</span><span class="level">80%</span></li>
+                        <li><span>GitHub / GitLab</span><span class="level">85%</span></li>
+                        <li><span>Docker</span><span class="level">70%</span></li>
+                        <li><span>Auth0 / JWT / Firebase</span><span class="level">70%</span></li>
+                        <li><span>API REST / Postman</span><span class="level">80%</span></li>
+                        <li><span>JUnit / Mockito / Jest</span><span class="level">75%</span></li>
+                        <li><span>Scrum / Kanban</span><span class="level">75%</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROYECTOS ===================== -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="projects.title">Proyectos destacados</h2>
+                <p class="section-subtitle" data-i18n="projects.subtitle">Trabajos académicos y personales</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Proyecto 1: Pokemon App -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <div class="project-artwork artwork-glitch" data-text="POKEMON">
+                            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+                                <rect width="400" height="250" fill="#0f172a"/>
+                                <circle cx="200" cy="100" r="60" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.4"/>
+                                <circle cx="200" cy="100" r="30" fill="#ef4444" opacity="0.3"/>
+                                <text x="200" y="160" font-family="monospace" font-size="16" fill="#22d3ee" text-anchor="middle" opacity="0.7">Pokémon</text>
+                                <text x="200" y="180" font-family="monospace" font-size="13" fill="#94a3b8" text-anchor="middle" opacity="0.6">API REST · React</text>
+                                <rect x="150" y="205" width="100" height="4" fill="#22d3ee" opacity="0.4"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Redux</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category" data-i18n="projects.cat1">Aplicación web</span>
+                        <h3 class="project-title">Pokémon App</h3>
+                        <p class="project-desc" data-i18n="projects.p1">Aplicación inspirada en Pokémon con búsqueda, filtros y gestión de datos mediante API REST. Interfaz responsiva y consumiendo datos externos en tiempo real.</p>
+                        <div class="project-tech">
+                            <span>React</span><span>Redux</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://pokemon-ip.vercel.app" target="_blank" rel="noopener" class="project-link">Ver demo <span class="arrow">→</span></a>
+                            <a href="https://github.com/edgartellom" target="_blank" rel="noopener" class="project-link" style="margin-left:auto;">Ver código <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 2: Balatro -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <div class="project-artwork artwork-glitch" data-text="BALATRO">
+                            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+                                <rect width="400" height="250" fill="#0f172a"/>
+                                <rect x="80" y="60" width="240" height="130" fill="none" stroke="#c084fc" stroke-width="2" opacity="0.4" rx="8"/>
+                                <text x="200" y="110" font-family="monospace" font-size="18" fill="#c084fc" text-anchor="middle" opacity="0.7">Balatro</text>
+                                <text x="200" y="135" font-family="monospace" font-size="13" fill="#94a3b8" text-anchor="middle" opacity="0.6">POO · SOLID · Java</text>
+                                <rect x="150" y="160" width="100" height="4" fill="#c084fc" opacity="0.4"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-tag">Java</span>
+                            <span class="project-tag">JavaFX</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category" data-i18n="projects.cat2">Juego de cartas</span>
+                        <h3 class="project-title">Balatro</h3>
+                        <p class="project-desc" data-i18n="projects.p2">Implementación del juego Balatro aplicando POO, principios SOLID y patrones de diseño. Desarrollado con Java y JavaFX para la asignatura de Algoritmos III.</p>
+                        <div class="project-tech">
+                            <span>Java</span><span>JavaFX</span><span>POO</span><span>SOLID</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/edgartellom/algo3_Balatro" target="_blank" rel="noopener" class="project-link">Ver código <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 3: Mitsumichi App -->
+                <article class="project-card">
+                    <div class="project-media">
+                        <div class="project-artwork artwork-glitch" data-text="MITSUMICHI">
+                            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+                                <rect width="400" height="250" fill="#0f172a"/>
+                                <rect x="50" y="50" width="300" height="150" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.3" rx="8"/>
+                                <text x="200" y="105" font-family="monospace" font-size="18" fill="#22d3ee" text-anchor="middle" opacity="0.7">Mitsumichi</text>
+                                <text x="200" y="130" font-family="monospace" font-size="13" fill="#94a3b8" text-anchor="middle" opacity="0.6">E-commerce · AWS</text>
+                                <circle cx="200" cy="175" r="6" fill="#22d3ee" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-tag">AWS</span>
+                            <span class="project-tag">SendGrid</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category" data-i18n="projects.cat3">E-commerce</span>
+                        <h3 class="project-title">Mitsumichi App</h3>
+                        <p class="project-desc" data-i18n="projects.p3">E-commerce de motocicletas con autenticación, gestión de imágenes y envío automático de correos. Arquitectura completa con frontend y backend desplegados.</p>
+                        <div class="project-tech">
+                            <span>React</span><span>Node.js</span><span>AWS</span><span>Cloudinary</span><span>SendGrid</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mitsumichi.vercel.app" target="_blank" rel="noopener" class="project-link">Ver demo <span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCIA PROFESIONAL ===================== -->
+    <section id="experience" class="section experience-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="experience.title">Experiencia profesional</h2>
+                <p class="section-subtitle" data-i18n="experience.subtitle">Mi trayectoria en el desarrollo de software e IA</p>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-date" data-i18n="experience.date1">Dic 2023 – Presente</div>
+                    <div class="experience-content">
+                        <span class="experience-company" data-i18n="experience.company1">Outlier, Scale AI · USA</span>
+                        <h3 class="experience-title" data-i18n="experience.role1">Experto en Código para Entrenar IA</h3>
+                        <ul class="experience-list">
+                            <li data-i18n="experience.exp1-1">Diseñar y resolver problemas de programación para el entrenamiento de modelos de IA.</li>
+                            <li data-i18n="experience.exp1-2">Evaluar y clasificar códigos generados por modelos de IA.</li>
+                            <li data-i18n="experience.exp1-3">Detectar errores en modelos de IA y elaborar la respuesta ideal para problemas de programación.</li>
+                        </ul>
+                        <div class="experience-subprojects">
+                            <strong data-i18n="experience.exp1-proyectos">Proyectos:</strong>
+                            <ul>
+                                <li data-i18n="experience.exp1-proy1">IA agéntica para automatización de tareas mediante herramientas y servicios en Internet.</li>
+                                <li data-i18n="experience.exp1-proy2">IA agéntica para análisis y resolución automatizada de issues en GitHub.</li>
+                                <li data-i18n="experience.exp1-proy3">IA generativa para asistencia en la resolución de problemas de programación.</li>
+                                <li data-i18n="experience.exp1-proy4">IA generativa para el diseño y desarrollo de páginas web de alto impacto.</li>
+                            </ul>
+                        </div>
+                        <div class="experience-achievements">
+                            <strong data-i18n="experience.exp1-logros">Logros:</strong>
+                            <ul>
+                                <li data-i18n="experience.exp1-logro1">Alcancé altos estándares de calidad en tareas de evaluación de código.</li>
+                                <li data-i18n="experience.exp1-logro2">Contribuí a la mejora de la precisión de modelos mediante la creación de respuestas de referencia.</li>
+                                <li data-i18n="experience.exp1-logro3">Seleccionado como revisor para proyectos especializados de IA agéntica y generativa.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CERTIFICACIONES ===================== -->
+    <section id="certifications" class="section certifications-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="certifications.title">Certificaciones</h2>
+                <p class="section-subtitle" data-i18n="certifications.subtitle">Formación complementaria</p>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">🐍</div>
+                    <div class="cert-info">
+                        <h3 class="cert-title" data-i18n="cert1.title">Python Essentials 1</h3>
+                        <span class="cert-issuer" data-i18n="cert1.issuer">Cisco Networking Academy</span>
+                        <span class="cert-date" data-i18n="cert1.date">2025</span>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🇬🇧</div>
+                    <div class="cert-info">
+                        <h3 class="cert-title" data-i18n="cert2.title">EFSET B2 English</h3>
+                        <span class="cert-issuer" data-i18n="cert2.issuer">EFSET</span>
+                        <span class="cert-date" data-i18n="cert2.date">Upper Intermediate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TERMINAL INTERACTIVA MODERNA ===================== -->
+    <section id="terminal" class="section terminal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="terminal.title">Terminal interactiva</h2>
+                <p class="section-subtitle" data-i18n="terminal.subtitle">Navega por mi portfolio desde la línea de comandos</p>
+            </div>
+
+            <div class="terminal-wrapper">
+                <div class="terminal-window" id="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-controls">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                        </div>
+                        <div class="terminal-title">zsh — edgar@portfolio:~$</div>
+                        <div class="terminal-status" id="terminal-status" data-i18n="term.status">● listo</div>
+                    </div>
+                    <div class="terminal-body" id="terminal-body">
+                        <!-- Output inyectado por JS -->
+                    </div>
+                    <div class="terminal-input-bar">
+                        <span class="prompt">edgar@portfolio:~$</span>
+                        <input type="text" id="terminal-input" autofocus autocomplete="off" spellcheck="false" />
+                    </div>
+                </div>
+                <div class="terminal-hint" data-i18n="terminal.hint">
+                    Prueba escribir: <code>help</code>, <code>about</code>, <code>projects</code>, <code>contact</code> o <code>navigate skills</code>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">¿Hablamos de código, IA o proyectos?</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-intro" data-i18n="contact.intro">
+                        Estoy abierto a colaborar en proyectos de desarrollo web e inteligencia artificial, aprender de otros desarrolladores o simplemente charlar sobre tecnología.
+                    </p>
+                    <div class="contact-item">
+                        <span class="contact-label" data-i18n="contact.label1">Email</span>
+                        <a href="mailto:edmateme@gmail.com" class="contact-value">edmateme@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label" data-i18n="contact.label2">Teléfono</span>
+                        <span class="contact-value">+54 11 6884 3038</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label" data-i18n="contact.label3">Ubicación</span>
+                        <span class="contact-value">Buenos Aires, Argentina</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label" data-i18n="contact.label4">GitHub</span>
+                        <a href="https://github.com/edgartellom" target="_blank" rel="noopener" class="contact-value">github.com/edgartellom</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label" data-i18n="contact.label5">LinkedIn</span>
+                        <a href="https://linkedin.com/in/edgar-tello" target="_blank" rel="noopener" class="contact-value">linkedin.com/in/edgar-tello</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label" data-i18n="contact.label6">Portfolio web</span>
+                        <a href="https://edgartellom.github.io/portfolio" target="_blank" rel="noopener" class="contact-value">edgartellom.github.io/portfolio</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/edgartellom" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display:block;">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C-4.422 18.07 2.182 17.76 2.182 17.76 3.428 16.16 4.604 15.28 4.604 15.28 6.313 14.29 7.48 13.52 7.48 13.52 7.48 13.52 6.14 12.87 3.91 12.22 3.91 12.22 3.26 10.96 2.34 9.4 2.34 9.4 2.34 9.4 3.14 7.89 4.34 7.58 5.12 7.25 6.69 6.41 8.27 6.15 8.27 6.15 8.96 7.49 9.83 6.95 9.83 6.95 10.96 9.12 12.82 9.42 12.82 9.42 13.68 10.84 13.68 10.84 14.37 11.7 14.91 11.36 15.4 10.76 15.4 10.76 16.36 9.53 17.49 8.56 17.49 8.56 18.54 7.72 19.51 7.72 20.28 8.77 20.28 12.12C23.68 18.97 24 15.64 24 12c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/edgar-tello" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display:block;">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="form-name" data-i18n="contact.form.name">Nombre</label>
+                            <input type="text" id="form-name" name="name" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email" data-i18n="contact.form.email">Email</label>
+                            <input type="email" id="form-email" name="email" required placeholder="correo@ejemplo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject" data-i18n="contact.form.subject">Asunto</label>
+                            <input type="text" id="form-subject" name="subject" placeholder="Asunto del mensaje">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message" data-i18n="contact.form.message">Mensaje</label>
+                            <textarea id="form-message" name="message" rows="5" required placeholder="Cuéntame sobre tu proyecto..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit" data-i18n="contact.btn">Enviar mensaje</button>
+                    </form>
+                    <div class="form-message" id="form-message" role="alert" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span class="logo-text">Edgar<span class="logo-accent">Tello</span></span>
+            </div>
+            <p class="footer-text" data-i18n="footer.text">Desarrollador Full Stack — Estudiante de Ingeniería Informática y DAM</p>
+            <div class="footer-copy">
+                &copy; <span id="year"></span> Edgar Mauricio Tello Meléndez. <span data-i18n="footer.copy">Hecho con curiosidad y código.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== JSON-LD SEO ===================== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Edgar Mauricio Tello Meléndez",
+        "jobTitle": "Desarrollador Full Stack · Estudiante de Ingeniería Informática",
+        "url": "https://edgartellom.github.io/portfolio/",
+        "image": "https://edgartellom.github.io/portfolio/assets/og-image.jpg",
+        "description": "Desarrollador Full Stack con experiencia en entrenamiento y evaluación de modelos de IA. Especializado en aplicaciones web, Java, Python, JavaScript, React, Node.js.",
+        "email": "edmateme@gmail.com",
+        "telephone": "+541168843038",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Buenos Aires",
+            "addressCountry": "AR"
+        },
+        "sameAs": [
+            "https://github.com/edgartellom",
+            "https://linkedin.com/in/edgar-tello",
+            "https://edgartellom.github.io/portfolio"
+        ]
+    }
+    </script>
+
+    <script src="js/main.js"></script>
+    <button id="scroll-top" class="scroll-top" aria-label="Volver arriba">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display:block;">
+            <path d="M7 14l5-5 5 5z"/>
+        </svg>
+    </button>
+</body>
+</html>
