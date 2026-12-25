@@ -10,7 +10,7 @@ app.use(cors({
   origin: [
     'http://localhost:8000',                    // local (Python http.server)
     'http://127.0.0.1:8000',                    // local alternativo
-    'https://TU-FRONTEND.vercel.app'            // ← reemplaza con tu URL de Vercel
+    'https://edgar-tello.vercel.app'
   ]
 }));
 app.use(express.json());
