@@ -829,15 +829,11 @@ Location: Buenos Aires, Argentina
   // Inicializar terminal
   printWelcome();
 
-  // ===================== FORMULARIO DE CONTACTO (FORMSPREE) =====================
-  // El formulario envía directamente a Formspree mediante su atributo action.
-  // Este listener queda desactivado para no interferir con el envío nativo.
-  /*
+  // ===================== FORMULARIO DE CONTACTO (FORMSPREE AJAX) =====================
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const formData = new FormData(contactForm);
-    const data = Object.fromEntries(formData.entries());
 
     const btn = contactForm.querySelector('.btn-submit');
     const originalText = btn.textContent;
@@ -847,34 +843,26 @@ Location: Buenos Aires, Argentina
     formMessage.style.display = 'none';
 
     try {
-      const response = await fetch(`${API_BASE}/api/contact`, {
+      const response = await fetch('https://formspree.io/f/xwlbabop', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
       });
 
-      if (!response.ok) {
-        throw new Error(t('contact.backendError'));
-      }
-
-      const contentType = response.headers.get('content-type');
-      if (!contentType || !contentType.includes('application/json')) {
-        throw new Error(t('contact.backendError'));
-      }
-
-      const result = await response.json();
-
-      if (result.success) {
+      if (response.ok) {
         formMessage.className = 'form-message success';
-        formMessage.textContent = result.message || t('contact.success');
+        formMessage.textContent = t('contact.success') || '¡Mensaje enviado correctamente!';
         contactForm.reset();
       } else {
-        throw new Error(result.error || t('contact.error'));
+        const errorData = await response.json().catch(() => ({}));
+        throw new Error(errorData.error || t('contact.error'));
       }
     } catch (err) {
       console.error(err);
       formMessage.className = 'form-message error';
-      formMessage.textContent = t('contact.backendError');
+      formMessage.textContent = t('contact.backendError') || 'Error al enviar el mensaje. Intenta de nuevo.';
     } finally {
       formMessage.style.display = 'block';
       btn.textContent = originalText;
@@ -885,7 +873,6 @@ Location: Buenos Aires, Argentina
       }, 5000);
     }
   });
-  */
 
   // ===================== INICIALIZACIÓN =====================
   document.addEventListener('DOMContentLoaded', () => {
