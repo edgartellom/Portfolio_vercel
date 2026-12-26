@@ -835,6 +835,14 @@ Location: Buenos Aires, Argentina
 
     const formData = new FormData(contactForm);
 
+    // Usar el asunto escrito por el usuario como asunto del email
+    const userSubject = document.getElementById('form-subject')?.value.trim();
+    if (userSubject) {
+      formData.set('_subject', userSubject);
+    } else {
+      formData.set('_subject', 'Nuevo mensaje de contacto - Portfolio Edgar Tello');
+    }
+
     const btn = contactForm.querySelector('.btn-submit');
     const originalText = btn.textContent;
 
@@ -854,7 +862,10 @@ Location: Buenos Aires, Argentina
       if (response.ok) {
         formMessage.className = 'form-message success';
         formMessage.textContent = t('contact.success') || '¡Mensaje enviado correctamente!';
-        contactForm.reset();
+        // Pequeño delay para que el usuario vea el mensaje antes de resetear
+        setTimeout(() => {
+          contactForm.reset();
+        }, 1500);
       } else {
         const errorData = await response.json().catch(() => ({}));
         throw new Error(errorData.error || t('contact.error'));
@@ -867,10 +878,6 @@ Location: Buenos Aires, Argentina
       formMessage.style.display = 'block';
       btn.textContent = originalText;
       btn.disabled = false;
-
-      setTimeout(() => {
-        formMessage.style.display = 'none';
-      }, 5000);
     }
   });
 
