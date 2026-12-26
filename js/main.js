@@ -829,7 +829,10 @@ Location: Buenos Aires, Argentina
   // Inicializar terminal
   printWelcome();
 
-  // ===================== FORMULARIO DE CONTACTO (BACKEND REAL) =====================
+  // ===================== FORMULARIO DE CONTACTO (FORMSPREE) =====================
+  // El formulario envía directamente a Formspree mediante su atributo action.
+  // Este listener queda desactivado para no interferir con el envío nativo.
+  /*
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
@@ -851,7 +854,6 @@ Location: Buenos Aires, Argentina
       });
 
       if (!response.ok) {
-        // Backend no disponible o error del servidor
         throw new Error(t('contact.backendError'));
       }
 
@@ -883,6 +885,7 @@ Location: Buenos Aires, Argentina
       }, 5000);
     }
   });
+  */
 
   // ===================== INICIALIZACIÓN =====================
   document.addEventListener('DOMContentLoaded', () => {
