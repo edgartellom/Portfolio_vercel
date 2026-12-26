@@ -132,6 +132,7 @@
       'contact.success': 'Mensaje enviado con éxito. Pronto recibirás respuesta.',
       'contact.error': 'Error de conexión con el servidor. Inténtalo de nuevo más tarde.',
       'contact.backendError': 'Backend no configurado. Configura el servidor Node.js en /backend para usar el formulario real.',
+      'contact.emptyMessage': 'Por favor, escribe un mensaje antes de enviar.',
 
       // Footer
       'footer.text': 'Desarrollador Full Stack — Estudiante de Ingeniería Informática y DAM',
@@ -312,6 +313,7 @@ Ubicación: Buenos Aires, Argentina`,
       'contact.btn': 'Send message',
       'contact.success': 'Message sent successfully. You\'ll receive a response soon.',
       'contact.error': 'Connection error with the server. Try again later.',
+      'contact.emptyMessage': 'Please write a message before sending.',
 
       // Footer
       'footer.text': 'Full Stack Developer — Computer Engineering and DAM Student',
@@ -834,6 +836,23 @@ Location: Buenos Aires, Argentina
     e.preventDefault();
 
     const formData = new FormData(contactForm);
+    const messageField = document.getElementById('form-message');
+    const messageValue = messageField?.value.trim();
+    const btn = contactForm.querySelector('.btn-submit');
+    const originalText = btn.textContent;
+
+    // Validar que el mensaje no esté vacío (preventDefault salta el required nativo)
+    if (!messageValue) {
+      formMessage.className = 'form-message error';
+      formMessage.textContent = t('contact.emptyMessage') || 'Por favor, escribe un mensaje antes de enviar.';
+      formMessage.style.display = 'block';
+      btn.textContent = originalText;
+      btn.disabled = false;
+      setTimeout(() => {
+        formMessage.style.display = 'none';
+      }, 3000);
+      return;
+    }
 
     // Usar el asunto escrito por el usuario como asunto del email
     const userSubject = document.getElementById('form-subject')?.value.trim();
@@ -842,9 +861,6 @@ Location: Buenos Aires, Argentina
     } else {
       formData.set('_subject', 'Nuevo mensaje de contacto - Portfolio Edgar Tello');
     }
-
-    const btn = contactForm.querySelector('.btn-submit');
-    const originalText = btn.textContent;
 
     btn.textContent = currentLang === 'es' ? 'Enviando...' : 'Sending...';
     btn.disabled = true;
@@ -862,7 +878,7 @@ Location: Buenos Aires, Argentina
       if (response.ok) {
         formMessage.className = 'form-message success';
         formMessage.textContent = t('contact.success') || '¡Mensaje enviado correctamente!';
-        // Pequeño delay para que el usuario vea el mensaje antes de resetear
+        // Limpiar campos después de un breve delay para que se vea el mensaje de éxito
         setTimeout(() => {
           contactForm.reset();
         }, 1500);
