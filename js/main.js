@@ -836,7 +836,7 @@ Location: Buenos Aires, Argentina
     e.preventDefault();
 
     const formData = new FormData(contactForm);
-    const messageField = document.getElementById('form-message');
+    const messageField = document.getElementById('form-message-text');
     const messageValue = messageField?.value.trim();
     const btn = contactForm.querySelector('.btn-submit');
     const originalText = btn.textContent;
@@ -878,10 +878,12 @@ Location: Buenos Aires, Argentina
       if (response.ok) {
         formMessage.className = 'form-message success';
         formMessage.textContent = t('contact.success') || '¡Mensaje enviado correctamente!';
-        // Limpiar campos después de un breve delay para que se vea el mensaje de éxito
+        formMessage.style.display = 'block';
+        // Limpiar campos y ocultar mensaje después de 3 segundos
         setTimeout(() => {
           contactForm.reset();
-        }, 1500);
+          formMessage.style.display = 'none';
+        }, 3000);
       } else {
         const errorData = await response.json().catch(() => ({}));
         throw new Error(errorData.error || t('contact.error'));
@@ -890,8 +892,11 @@ Location: Buenos Aires, Argentina
       console.error(err);
       formMessage.className = 'form-message error';
       formMessage.textContent = t('contact.backendError') || 'Error al enviar el mensaje. Intenta de nuevo.';
-    } finally {
       formMessage.style.display = 'block';
+      setTimeout(() => {
+        formMessage.style.display = 'none';
+      }, 3000);
+    } finally {
       btn.textContent = originalText;
       btn.disabled = false;
     }
