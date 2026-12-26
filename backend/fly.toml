@@ -1,0 +1,23 @@
+app = "edgar-tello-backend"
+primary_region = "sjc"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "3000"
+
+[experimental]
+  auto_rollback = true
+
+[[services]]
+  internal_port = 3000
+  http_checks = []
+  [[services.ports]]
+    port = 80
+    handlers = ["http"]
+    force_https = true
+
+  [[services.tcp_checks]]
+    interval = "10s"
+    timeout = "2s"

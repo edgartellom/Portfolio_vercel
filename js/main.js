@@ -14,7 +14,7 @@
   const TYPEWRITER_PAUSE = 1500;     // ms de pausa entre mensajes
   // Detecta automáticamente si estamos en local o en producción
   const isLocalhost = location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname === '0.0.0.0';
-  const API_BASE = isLocalhost ? 'http://localhost:3000' : 'https://portfolio-vercel-yjfo.onrender.com';
+  const API_BASE = isLocalhost ? 'http://localhost:3000' : 'https://edgar-tello-backend.fly.dev';
 
   // ===================== TRADUCCIONES =====================
   const TRANSLATIONS = {
