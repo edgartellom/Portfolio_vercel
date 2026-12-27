@@ -365,11 +365,17 @@ body.light-theme .nav-btn:hover {
   background: #0ea5e9;
 }
 
-.nav-right {
+.nav-actions {
   display: flex;
   align-items: center;
   gap: 12px;
   margin-left: auto;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .nav-controls {
@@ -2181,14 +2187,14 @@ body.light-theme .scroll-top {
   }
 
   .nav-link {
-    font-size: 0.78rem;
+    font-size: 0.85rem;
     flex-shrink: 1;
   }
 
   .nav-btn {
     flex-shrink: 0;
     padding: 6px 12px;
-    font-size: 0.78rem;
+    font-size: 0.85rem;
   }
 
   .nav-icon-btn {
@@ -2227,6 +2233,16 @@ body.light-theme .scroll-top {
 
   .certifications-grid {
     gap: 28px;
+  }
+
+  /* Navbar más grande en escritorio estándar */
+  .nav-link {
+    font-size: 0.95rem;
+  }
+
+  .nav-btn {
+    font-size: 0.9rem;
+    padding: 10px 18px;
   }
 }
 
@@ -2270,5 +2286,15 @@ body.light-theme .scroll-top {
 
   .section-title {
     font-size: 3rem;
+  }
+
+  /* Navbar aún más grande en pantallas muy grandes */
+  .nav-link {
+    font-size: 1rem;
+  }
+
+  .nav-btn {
+    font-size: 0.95rem;
+    padding: 10px 20px;
   }
 }
