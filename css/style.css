@@ -2204,6 +2204,15 @@ body.light-theme .scroll-top {
     width: fit-content;
   }
 
+  /* Desktop hero: descripción izquierda, terminal derecha */
+  .hero-content {
+    grid-column: 1;
+  }
+
+  .hero-visual {
+    grid-column: 2;
+  }
+
   /* Desktop navbar: fila normal dentro del header */
   .nav-content {
     flex-wrap: nowrap;
