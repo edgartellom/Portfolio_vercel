@@ -1864,11 +1864,12 @@ body.light-theme .scroll-top {
     background: var(--bg);
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 32px;
+    justify-content: flex-start;
+    gap: 24px;
     transition: left 0.3s ease;
     border-top: 1px solid var(--border);
-    padding: 40px 20px;
+    padding: 20px;
+    overflow-x: hidden;
     overflow-y: auto;
     z-index: 999;
   }
@@ -1879,9 +1880,10 @@ body.light-theme .scroll-top {
 
   .nav-menu .nav-link {
     font-size: 1.1rem;
-    padding: 16px 0;
+    padding: 14px 0;
     width: 100%;
-    text-align: center;
+    text-align: left;
+    box-sizing: border-box;
   }
 
   .nav-menu .nav-link:hover {
@@ -2047,17 +2049,32 @@ body.light-theme .scroll-top {
     background: var(--bg);
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 32px;
+    justify-content: flex-start;
+    gap: 24px;
     transition: left 0.3s ease;
     border-top: 1px solid var(--border);
-    padding: 40px 20px;
+    padding: 20px;
+    overflow-x: hidden;
     overflow-y: auto;
     z-index: 999;
   }
 
   .nav-menu.active {
     left: 0;
+  }
+
+  .nav-menu .nav-link {
+    font-size: 1.1rem;
+    padding: 14px 0;
+    width: 100%;
+    text-align: left;
+    box-sizing: border-box;
+  }
+
+  .nav-menu .nav-link:hover {
+    background: rgba(34, 211, 238, 0.05);
+    border-radius: 8px;
+    color: var(--accent);
   }
 }
 
