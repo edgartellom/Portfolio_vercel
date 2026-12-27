@@ -1632,195 +1632,224 @@ body.light-theme .scroll-top {
 
 /* ---------- Responsive ---------- */
 
-/* Base: móviles (por defecto) */
-.section {
-  padding: 70px 0;
-}
-
-.section-title {
-  font-size: 2rem;
-}
-
-.section-subtitle {
-  font-size: 1rem;
-}
-
-.about-stats {
-  grid-template-columns: 1fr;
-  gap: 16px;
-  margin-top: 32px;
-}
-
-.stat-card {
-  flex-direction: column;
-  text-align: center;
-  gap: 12px;
-  padding: 20px;
-}
-
-.about-contact {
-  flex-direction: column;
-  gap: 12px;
-}
-
-.hero-container {
-  grid-template-columns: 1fr;
-  gap: 40px;
-  text-align: center;
-  padding: 0 16px;
-}
-
-.hero-content {
-  align-items: center;
-  text-align: center;
-}
-
-.hero-cta {
-  justify-content: center;
-  flex-direction: column;
-  width: 100%;
-}
-
-.hero-cta .btn {
-  width: 100%;
-  max-width: 280px;
-}
-
-.hero-stats {
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 24px;
-  margin-top: 32px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
-}
-
-.stat-item {
-  min-width: 120px;
-}
-
-.hero-visual {
-  order: -1;
-  display: flex;
-  justify-content: center;
-}
-
-.terminal-preview {
-  max-width: 100%;
-  width: 100%;
-}
-
-.hero-scroll {
-  bottom: 24px;
-}
-
-.about-grid,
-.contact-grid {
-  grid-template-columns: 1fr;
-  gap: 40px;
-}
-
-.projects-grid {
-  grid-template-columns: 1fr;
-  gap: 24px;
-}
-
-.skills-grid {
-  grid-template-columns: 1fr;
-  gap: 20px;
-}
-
-.certifications-grid {
-  grid-template-columns: 1fr;
-  gap: 20px;
-}
-
-.skill-card,
-.cert-card,
-.project-card {
-  padding: 24px;
-}
-
-.project-media {
-  height: 180px;
-}
-
-.experience-item {
-  padding: 24px;
-}
-
-.terminal-body {
-  max-height: 260px;
-  font-size: 0.9rem;
-  padding: 20px;
-}
-
-.terminal-input-bar {
-  padding: 14px 16px;
-}
-
-.contact-form-wrapper {
-  padding: 24px;
-}
-
-.form-group {
-  margin-bottom: 16px;
-}
-
-.form-message {
-  font-size: 0.85rem;
-  padding: 10px 14px;
-}
-
-.scroll-top {
-  bottom: 20px;
-  right: 20px;
-  width: 48px;
-  height: 48px;
-}
-
-/* Navbar móvil */
+/* Base (desktop): navbar en fila dentro del header */
 .nav-toggle {
-  display: flex;
-}
-
-.nav-btn {
   display: none;
 }
 
+.nav-btn {
+  display: block;
+}
+
 .nav-menu {
-  position: fixed;
-  top: 72px;
-  left: -100%;
-  width: 100%;
-  height: calc(100vh - 72px);
-  background: var(--bg);
-  flex-direction: column;
+  position: static;
+  width: auto;
+  height: auto;
+  background: transparent;
+  flex-direction: row;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 32px;
-  transition: left 0.3s ease;
-  border-top: 1px solid var(--border);
-  padding: 40px 20px;
-  overflow-y: auto;
-  z-index: 999;
+  border-top: none;
+  padding: 0;
+  overflow-y: visible;
 }
 
 .nav-menu.active {
-  left: 0;
+  left: auto;
 }
 
-.nav-menu .nav-link {
-  font-size: 1.1rem;
-  padding: 16px 0;
-  width: 100%;
-  text-align: center;
-}
+/* Móvil y tablet: hamburguesa overlay */
+@media (max-width: 900px) {
+  .section {
+    padding: 70px 0;
+  }
 
-.nav-menu .nav-link:hover {
-  background: rgba(34, 211, 238, 0.05);
-  border-radius: 8px;
-  color: var(--accent);
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .stat-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    padding: 20px;
+  }
+
+  .about-contact {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+    padding: 0 16px;
+  }
+
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-cta {
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+
+  .stat-item {
+    min-width: 120px;
+  }
+
+  .hero-visual {
+    order: -1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .terminal-preview {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .hero-scroll {
+    bottom: 24px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .skill-card,
+  .cert-card,
+  .project-card {
+    padding: 24px;
+  }
+
+  .project-media {
+    height: 180px;
+  }
+
+  .experience-item {
+    padding: 24px;
+  }
+
+  .terminal-body {
+    max-height: 260px;
+    font-size: 0.9rem;
+    padding: 20px;
+  }
+
+  .terminal-input-bar {
+    padding: 14px 16px;
+  }
+
+  .contact-form-wrapper {
+    padding: 24px;
+  }
+
+  .form-group {
+    margin-bottom: 16px;
+  }
+
+  .form-message {
+    font-size: 0.85rem;
+    padding: 10px 14px;
+  }
+
+  .scroll-top {
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+  }
+
+  /* Navbar móvil */
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 72px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 72px);
+    background: var(--bg);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    transition: left 0.3s ease;
+    border-top: 1px solid var(--border);
+    padding: 40px 20px;
+    overflow-y: auto;
+    z-index: 999;
+  }
+
+  .nav-menu.active {
+    left: 0;
+  }
+
+  .nav-menu .nav-link {
+    font-size: 1.1rem;
+    padding: 16px 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-menu .nav-link:hover {
+    background: rgba(34, 211, 238, 0.05);
+    border-radius: 8px;
+    color: var(--accent);
+  }
 }
 
 /* Tablets / phablets */
@@ -1961,7 +1990,7 @@ body.light-theme .scroll-top {
     height: 52px;
   }
 
-  /* Tablet navbar */
+  /* Tablet navbar: mismo overlay móvil hasta 900px */
   .nav-toggle {
     display: flex;
   }
@@ -1993,7 +2022,7 @@ body.light-theme .scroll-top {
   }
 }
 
-/* Laptops / tablets apaisadas */
+/* Laptops / tablets apaisadas y desktop */
 @media (width >= 64rem) {
   .container {
     max-width: 1000px;
@@ -2086,7 +2115,7 @@ body.light-theme .scroll-top {
     height: 56px;
   }
 
-  /* Desktop navbar */
+  /* Desktop navbar: fila normal dentro del header */
   .nav-toggle {
     display: none;
   }
