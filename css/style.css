@@ -263,6 +263,7 @@ body.light-theme .nav-container {
   justify-content: space-between;
   align-items: center;
   height: 72px;
+  flex-wrap: nowrap;
 }
 
 @media (width >= 64rem) {
@@ -288,6 +289,7 @@ body.light-theme .nav-container {
   align-items: center;
   gap: 32px;
   flex: 1;
+  flex-wrap: nowrap;
 }
 
 .nav-logo {
@@ -2147,6 +2149,10 @@ body.light-theme .scroll-top {
   }
 
   /* Desktop navbar: fila normal dentro del header */
+  .nav-content {
+    flex-wrap: nowrap;
+  }
+
   .nav-toggle {
     display: none;
   }
@@ -2163,14 +2169,19 @@ body.light-theme .scroll-top {
     flex-direction: row;
     align-items: center;
     justify-content: flex-start;
-    gap: 32px;
+    gap: 20px;
     border-top: none;
     padding: 0;
     overflow-y: visible;
+    flex-wrap: nowrap;
   }
 
   .nav-menu.active {
     left: auto;
+  }
+
+  .nav-link {
+    font-size: 0.85rem;
   }
 }
 
