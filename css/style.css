@@ -2192,7 +2192,7 @@ body.light-theme .scroll-top {
     height: 56px;
   }
 
-  /* Desktop hero-scroll: abarcar todo el ancho del grid */
+  /* Desktop hero-scroll: centrado debajo del contenido */
   .hero-scroll {
     grid-column: 1 / -1;
     margin-top: 40px;
@@ -2202,6 +2202,11 @@ body.light-theme .scroll-top {
 
   .hero-scroll .scroll-arrow {
     margin: 0 auto;
+  }
+
+  /* Centrar contenido del hero en desktop */
+  .hero-container {
+    justify-items: center;
   }
 
   /* Desktop navbar: fila normal dentro del header */
