@@ -2027,3 +2027,34 @@ body.light-theme .scroll-top {
     font-size: 0.9rem;
   }
 }
+
+/* Desktop: menú en fila normal */
+@media (min-width: 901px) {
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav-btn {
+    display: block;
+  }
+
+  .nav-menu {
+    position: static;
+    width: auto;
+    height: auto;
+    background: transparent;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 32px;
+    border-top: none;
+    padding: 0;
+    left: auto;
+    overflow-y: visible;
+    transform: none;
+  }
+
+  .nav-menu.active {
+    left: auto;
+  }
+}
