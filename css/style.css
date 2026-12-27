@@ -2169,7 +2169,7 @@ body.light-theme .scroll-top {
     flex-direction: row;
     align-items: center;
     justify-content: flex-start;
-    gap: 20px;
+    gap: 14px;
     border-top: none;
     padding: 0;
     overflow-y: visible;
@@ -2181,7 +2181,18 @@ body.light-theme .scroll-top {
   }
 
   .nav-link {
-    font-size: 0.85rem;
+    font-size: 0.78rem;
+    flex-shrink: 1;
+  }
+
+  .nav-btn {
+    flex-shrink: 0;
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
+
+  .nav-icon-btn {
+    flex-shrink: 0;
   }
 }
 
