@@ -1789,6 +1789,11 @@ body.light-theme .scroll-top {
     transform: none;
     margin-top: 30px;
     animation: none;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 
   .about-grid,
