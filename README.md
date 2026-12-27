@@ -5,15 +5,15 @@ Portfolio moderno y profesional personalizado con la información de **Edgar Mau
 ## Estructura
 
 ```
-portfolio-clasico/
+portfolio/
 ├── index.html                  # HTML personalizado con SEO, Open Graph y JSON-LD
 ├── css/
 │   └── style.css               # Diseño moderno + variables para tema claro/oscuro
 ├── js/
-│   └── main.js                 # Terminal integrada, toggle tema, i18n ES/EN, typewriter, fetch al backend
+│   └── main.js                 # Terminal integrada, toggle tema, i18n ES/EN, typewriter, formulario AJAX
 ├── assets/
 │   ├── cv/
-│   │   └── CV_ETM_v2-2026-ES.pdf   # Hoja de vida real (descargable desde el portfolio)
+│   │   └── CV_ETM_v2-2026-ES.pdf   # Hoja de vida (descargable desde el portfolio)
 │   └── og-image.jpg            # Imagen para redes sociales (opcional)
 └── README.md
 ```
@@ -61,66 +61,31 @@ portfolio-clasico/
 - **CV descargable:** PDF en `assets/cv/CV_ETM_v2-2026-ES.pdf`, accesible desde el botón "Descargar CV" en la navbar y en la sección Sobre mí.
 - **SEO optimizado:** Metaetiquetas, Open Graph, Twitter Cards, canonical, JSON-LD (Schema.org Person con datos personales).
 - **Responsive:** Menú móvil, grids adaptativos, terminal usable en móvil.
+- **Formulario de contacto:** Envío de mensajes vía Formspree sin necesidad de backend propio.
 
 ## Cómo usar el frontend
 
 1. Abre `index.html` en tu navegador, o sírvelo con un servidor local:
    ```bash
-   cd portfolio-clasico
+   cd portfolio
    python3 -m http.server 8000
    ```
    Luego visita `http://localhost:8000`.
 
-2. Para publicar el frontend, sube los archivos (excepto `backend/`) a GitHub Pages, Netlify, Vercel, etc.
+2. Para publicar el frontend, sube los archivos a GitHub Pages, Netlify, Vercel, etc.
 
-## Cómo usar el backend (formulario de contacto real)
+## Formulario de contacto
 
-El formulario envía una petición a `POST /api/contact`. Necesitas desplegar el backend para que funcione.
+El formulario envía los mensajes directamente a [Formspree](https://formspree.io) mediante AJAX. No requiere servidor backend ni configuración de SMTP.
 
-1. Entra en la carpeta del backend:
-   ```bash
-   cd portfolio-clasico/backend
-   ```
-
-2. Instala dependencias:
-   ```bash
-   npm install
-   ```
-
-3. Copia el archivo de variables de entorno y edítalo:
-   ```bash
-   cp .env.example .env
-   # edita .env con tus datos SMTP y correo de destino
-   ```
-
-4. Inicia el servidor:
-   ```bash
-   npm start
-   ```
-   El backend escuchará en `http://localhost:3000`.
-
-5. Si el frontend y el backend están en dominios diferentes, cambia `API_BASE` en `js/main.js`.
-
-### Variables de entorno (`.env`)
-
-| Variable | Descripción | Obligatorio |
-|----------|-------------|-------------|
-| `PORT` | Puerto del servidor | No (default 3000) |
-| `SMTP_HOST` | Servidor SMTP para emails | No* |
-| `SMTP_PORT` | Puerto SMTP | No* |
-| `SMTP_SECURE` | `true` si usa SSL/TLS | No* |
-| `SMTP_USER` | Usuario SMTP | No* |
-| `SMTP_PASS` | Contraseña SMTP / App Password | No* |
-| `CONTACT_EMAIL` | Correo donde llegan los mensajes | No* |
-
-\* Si no se configuran SMTP, el endpoint responde con éxito pero **no envía correo real** (útil para pruebas).
+Los mensajes llegan al correo configurado en tu cuenta de Formspree.
 
 ## Personalización adicional
 
 - **Datos personales:** Edita `index.html` (nombre, email, tel, redes, proyectos).
 - **Colores:** Modifica las variables CSS en `:root` dentro de `css/style.css`.
 - **Comandos de terminal:** Amplía el objeto `COMMANDS_ES` / `COMMANDS_EN` en `js/main.js`.
-- **Endpoint API:** Cambia `API_BASE` en `js/main.js` si el backend está en otro dominio.
+- **Formspree:** Cambia el endpoint `https://formspree.io/f/xwlbabop` en `js/main.js` por el tuyo propio.
 
 ## Créditos
 
