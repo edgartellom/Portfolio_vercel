@@ -1785,16 +1785,12 @@ body.light-theme .scroll-top {
   }
 
   .hero-scroll {
-    position: relative;
-    bottom: auto;
-    left: auto;
-    transform: none;
-    margin-top: 30px;
-    animation: none;
-    text-align: center;
-    width: 100%;
-    display: flex;
-    justify-content: center;
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    animation: float 3s ease-in-out infinite;
   }
 
   .about-grid,
