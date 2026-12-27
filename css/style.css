@@ -2195,11 +2195,13 @@ body.light-theme .scroll-top {
     grid-column: 1 / -1;
     margin-top: 40px;
     width: 100%;
-    text-align: center;
+    display: flex;
+    justify-content: center;
   }
 
   .hero-scroll .scroll-arrow {
     margin: 0 auto;
+    width: fit-content;
   }
 
   /* Desktop navbar: fila normal dentro del header */
