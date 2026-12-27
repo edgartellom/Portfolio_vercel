@@ -1767,9 +1767,10 @@ body.light-theme .scroll-top {
   }
 
   .hero-visual {
-    order: -1;
+    order: 2;
     display: flex;
     justify-content: center;
+    margin-top: 40px;
   }
 
   .terminal-preview {
