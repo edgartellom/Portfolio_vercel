@@ -1958,6 +1958,35 @@ body.light-theme .scroll-top {
     width: 56px;
     height: 56px;
   }
+
+  /* Navbar en desktop */
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav-menu {
+    position: static;
+    width: auto;
+    height: auto;
+    background: transparent;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    border-top: none;
+    padding: 0;
+    left: auto;
+    overflow-y: visible;
+  }
+
+  .nav-menu.active {
+    left: auto;
+  }
+
+  .nav-btn {
+    display: block;
+    margin-left: 32px;
+  }
 }
 
 /* Ajustes específicos para móviles pequeños */
