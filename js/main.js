@@ -415,6 +415,20 @@ Location: Buenos Aires, Argentina`,
     }
   };
 
+  // Toggle menú hamburguesa móvil
+  navToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+    navToggle.classList.toggle('active');
+  });
+
+  // Cerrar menú al hacer click en un enlace
+  navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      navMenu.classList.remove('active');
+      navToggle.classList.remove('active');
+    });
+  });
+
   const setActiveNavLink = (id) => {
     navLinks.forEach((link) => {
       link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
