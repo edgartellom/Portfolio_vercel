@@ -293,8 +293,9 @@ body.light-theme .nav-container {
 
 .nav-menu {
   display: flex;
-  gap: 40px;
+  gap: 32px;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .nav-link {
@@ -303,8 +304,6 @@ body.light-theme .nav-container {
   font-weight: 500;
   transition: color 0.2s ease;
   white-space: nowrap;
-  min-width: 70px;
-  text-align: center;
 }
 
 .nav-link:hover {
@@ -323,7 +322,7 @@ body.light-theme .nav-container {
   border-radius: 8px;
   font-size: 0.85rem;
   white-space: nowrap;
-  margin-left: 32px;
+  margin-left: 8px;
 }
 
 .nav-btn:hover {
@@ -1783,6 +1782,7 @@ body.light-theme .scroll-top {
   border-top: 1px solid var(--border);
   padding: 40px 20px;
   overflow-y: auto;
+  z-index: 999;
 }
 
 .nav-menu.active {
@@ -1791,7 +1791,7 @@ body.light-theme .scroll-top {
 
 .nav-menu .nav-link {
   font-size: 1.1rem;
-  padding: 12px 0;
+  padding: 16px 0;
   width: 100%;
   text-align: center;
 }
@@ -1799,6 +1799,7 @@ body.light-theme .scroll-top {
 .nav-menu .nav-link:hover {
   background: rgba(34, 211, 238, 0.05);
   border-radius: 8px;
+  color: var(--accent);
 }
 
 .contact-form-wrapper {
@@ -1959,39 +1960,6 @@ body.light-theme .scroll-top {
     height: 56px;
   }
 
-  /* Navbar en desktop */
-  .nav-toggle {
-    display: none;
-  }
-
-  .nav-menu {
-    position: static;
-    width: auto;
-    height: auto;
-    background: transparent;
-    flex-direction: row;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 48px;
-    flex-wrap: wrap;
-    border-top: none;
-    padding: 0;
-    left: auto;
-    overflow-y: visible;
-  }
-
-  .nav-menu.active {
-    left: auto;
-  }
-
-  .nav-btn {
-    display: block;
-    margin-left: 32px;
-  }
-
-  .nav-link {
-    white-space: nowrap;
-  }
 }
 
 /* Ajustes específicos para móviles pequeños */
