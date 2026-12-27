@@ -44,31 +44,42 @@
     <!-- ===================== NAVEGACIÓN MODERNA ===================== -->
     <nav class="nav-container" id="navbar">
         <div class="nav-content">
-            <a href="#" class="nav-logo" aria-label="Ir al inicio">
-                <span class="logo-symbol">&lt;/&gt;</span>
-                <span class="logo-text" data-i18n="nav.logo">Edgar<span class="logo-accent">Tello</span></span>
-            </a>
+            <div class="nav-left">
+                <a href="#" class="nav-logo" aria-label="Ir al inicio">
+                    <span class="logo-symbol">&lt;/&gt;</span>
+                    <span class="logo-text" data-i18n="nav.logo">Edgar<span class="logo-accent">Tello</span></span>
+                </a>
 
-            <div class="nav-menu" id="nav-menu">
-                <a href="#hero" class="nav-link active" data-i18n="nav.inicio">Inicio</a>
-                <a href="#about" class="nav-link" data-i18n="nav.sobre">Sobre mí</a>
-                <a href="#skills" class="nav-link" data-i18n="nav.habilidades">Habilidades</a>
-                <a href="#projects" class="nav-link" data-i18n="nav.proyectos">Proyectos</a>
-                <a href="#experience" class="nav-link" data-i18n="nav.experiencia">Experiencia</a>
-                <a href="#certifications" class="nav-link" data-i18n="nav.certificaciones">Certificaciones</a>
-                <a href="#terminal" class="nav-link" data-i18n="nav.terminal">Terminal</a>
-                <a href="#contact" class="nav-link" data-i18n="nav.contacto">Contacto</a>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#hero" class="nav-link active" data-i18n="nav.inicio">Inicio</a>
+                    <a href="#about" class="nav-link" data-i18n="nav.sobre">Sobre mí</a>
+                    <a href="#skills" class="nav-link" data-i18n="nav.habilidades">Habilidades</a>
+                    <a href="#projects" class="nav-link" data-i18n="nav.proyectos">Proyectos</a>
+                    <a href="#experience" class="nav-link" data-i18n="nav.experiencia">Experiencia</a>
+                    <a href="#certifications" class="nav-link" data-i18n="nav.certificaciones">Certificaciones</a>
+                    <a href="#terminal" class="nav-link" data-i18n="nav.terminal">Terminal</a>
+                    <a href="#contact" class="nav-link" data-i18n="nav.contacto">Contacto</a>
+                </div>
             </div>
 
-            <a href="assets/cv/CV_ETM_v2-2026-ES.pdf" class="nav-btn" download data-i18n="nav.descargarCV">Descargar CV</a>
+            <div class="nav-right">
+                <a href="assets/cv/CV_ETM_v2-2026-ES.pdf" class="nav-btn" download>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:block; margin-right:6px;">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    CV
+                </a>
 
-            <div class="nav-controls">
-                <button id="theme-toggle" class="nav-icon-btn" aria-label="Cambiar tema" title="Tema claro/oscuro">
-                    <span class="icon theme-icon">🌙</span>
-                </button>
-                <button id="lang-toggle" class="nav-icon-btn" aria-label="Cambiar idioma" title="Español/Inglés">
-                    <span class="icon lang-icon">🇪🇸</span>
-                </button>
+                <div class="nav-controls">
+                    <button id="theme-toggle" class="nav-icon-btn" aria-label="Cambiar tema" title="Tema claro/oscuro">
+                        <span class="icon theme-icon">🌙</span>
+                    </button>
+                    <button id="lang-toggle" class="nav-icon-btn" aria-label="Cambiar idioma" title="Español/Inglés">
+                        <span class="icon lang-icon">🇪🇸</span>
+                    </button>
+                </div>
             </div>
 
             <div class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">

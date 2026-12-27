@@ -266,6 +266,12 @@ body.light-theme .nav-container {
   height: 72px;
 }
 
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
 .nav-logo {
   display: flex;
   align-items: center;
@@ -274,7 +280,6 @@ body.light-theme .nav-container {
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--text);
-  margin-right: 40px;
 }
 
 .logo-symbol {
@@ -293,7 +298,7 @@ body.light-theme .nav-container {
 
 .nav-menu {
   display: flex;
-  gap: 32px;
+  gap: 28px;
   align-items: center;
   flex-wrap: wrap;
 }
@@ -317,12 +322,14 @@ body.light-theme .nav-container {
 .nav-btn {
   background: var(--accent);
   color: #000;
-  padding: 10px 20px;
+  padding: 8px 16px;
   font-weight: 600;
   border-radius: 8px;
   font-size: 0.85rem;
   white-space: nowrap;
-  margin-left: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .nav-btn:hover {
@@ -338,11 +345,16 @@ body.light-theme .nav-btn:hover {
   background: #0ea5e9;
 }
 
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .nav-controls {
   display: flex;
   gap: 8px;
   align-items: center;
-  margin-left: 16px;
 }
 
 .nav-toggle {
