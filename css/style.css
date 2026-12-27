@@ -2117,6 +2117,7 @@ body.light-theme .scroll-top {
   }
 
   .hero-container {
+    grid-template-columns: 1fr 1fr;
     gap: 60px;
     padding: 0 32px;
   }
@@ -2190,20 +2191,6 @@ body.light-theme .scroll-top {
     height: 56px;
   }
 
-  /* Desktop hero-scroll: abarcar todo el ancho del grid */
-  .hero-scroll {
-    grid-column: 1 / -1;
-    margin-top: 40px;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-  }
-
-  .hero-scroll .scroll-arrow {
-    margin: 0 auto;
-    width: fit-content;
-  }
-
   /* Desktop hero: descripción izquierda, terminal derecha */
   .hero-content {
     grid-column: 1;
@@ -2211,6 +2198,18 @@ body.light-theme .scroll-top {
 
   .hero-visual {
     grid-column: 2;
+  }
+
+  /* Desktop hero-scroll: abarcar todo el ancho y centrar burbujas */
+  .hero-scroll {
+    grid-column: 1 / -1;
+    margin-top: 40px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-scroll .scroll-arrow {
+    display: inline-block;
   }
 
   /* Desktop navbar: fila normal dentro del header */
