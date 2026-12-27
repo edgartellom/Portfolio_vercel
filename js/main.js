@@ -493,12 +493,18 @@ Location: Buenos Aires, Argentina`,
     const isActive = navMenu.classList.toggle('active');
     navToggle.classList.toggle('active', isActive);
     navToggle.setAttribute('aria-expanded', isActive);
+    if (isActive) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
   });
 
   navLinks.forEach((link) => {
     link.addEventListener('click', () => {
       navMenu.classList.remove('active');
       navToggle.classList.remove('active');
+      document.body.style.overflow = '';
     });
   });
 
