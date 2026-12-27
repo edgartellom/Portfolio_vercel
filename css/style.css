@@ -2192,6 +2192,12 @@ body.light-theme .scroll-top {
     height: 56px;
   }
 
+  /* Desktop hero-scroll: abarcar todo el ancho del grid */
+  .hero-scroll {
+    grid-column: 1 / -1;
+    margin-top: 40px;
+  }
+
   /* Desktop navbar: fila normal dentro del header */
   .nav-content {
     flex-wrap: nowrap;
