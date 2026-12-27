@@ -2196,6 +2196,12 @@ body.light-theme .scroll-top {
   .hero-scroll {
     grid-column: 1 / -1;
     margin-top: 40px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-scroll .scroll-arrow {
+    margin: 0 auto;
   }
 
   /* Desktop navbar: fila normal dentro del header */
