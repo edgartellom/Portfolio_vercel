@@ -257,8 +257,7 @@ body.light-theme .nav-container {
 }
 
 .nav-content {
-  max-width: 1100px;
-  margin: 0 auto;
+  width: 100%;
   padding: 0 24px;
   display: flex;
   justify-content: space-between;
@@ -266,10 +265,29 @@ body.light-theme .nav-container {
   height: 72px;
 }
 
+@media (width >= 64rem) {
+  .nav-content {
+    padding: 0 40px;
+  }
+}
+
+@media (width >= 75rem) {
+  .nav-content {
+    padding: 0 60px;
+  }
+}
+
+@media (width >= 87.5rem) {
+  .nav-content {
+    padding: 0 80px;
+  }
+}
+
 .nav-left {
   display: flex;
   align-items: center;
   gap: 32px;
+  flex: 1;
 }
 
 .nav-logo {
@@ -349,6 +367,7 @@ body.light-theme .nav-btn:hover {
   display: flex;
   align-items: center;
   gap: 12px;
+  margin-left: auto;
 }
 
 .nav-controls {
